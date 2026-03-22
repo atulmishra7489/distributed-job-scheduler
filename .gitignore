@@ -1,0 +1,1 @@
+target/ .idea/ *.iml .env *.log *.class .DS_Store
